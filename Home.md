@@ -16,6 +16,13 @@ This application benefits all business mans, enabling them to generate and edit 
 ## Application Description
  This app is designed to make it easier for you to sign a contract. The Contract Maker application can make users create, modify, and sign their contracts anytime, anywhere. Users can save the contract templates they created and their signatures in our database.
 
+## MVP Goals
+* Account creation and authentication
+* Access to contract database. 
+* Searching for client engagement
+* Error Warming
+* Contract edition
+
 ## Sprint (semester 2 updating)
 [Sprint Backlog](https://docs.google.com/document/d/1xPZRKSBsuZsJjXHxV-r7Vb542ScuiuPkbHd2r5-9zPI/edit)
 
