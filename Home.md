@@ -6,7 +6,8 @@ SEIDENBERG SCHOOL OF COMPUTER SCIENCE AND INFORMATION SYSTEMS
 ## Target Audiences
 This application benefits all business mans, enabling them to generate and edit their contracts and tax returns. This application is also ideal for contract managers who often works remotely.
 
-## [Code Link](https://github.com/wnorales/CS-692--2)
+## Code
+[Code Link](https://github.com/wnorales/CS-692--2)
 
 ## Team 3
 ### members:
