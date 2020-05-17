@@ -26,7 +26,14 @@ This application benefits all business mans, enabling them to generate and edit 
 ## Sprint (semester 2 updating)
 [Sprint Backlog](https://docs.google.com/document/d/1xPZRKSBsuZsJjXHxV-r7Vb542ScuiuPkbHd2r5-9zPI/edit)
 
-## Deliverable 
+## Deliverable (semester 1)
+[Deliverable 1](https://docs.google.com/presentation/d/1dMxDqTiPzFBl4-Tmr_WBLrbgXi6stjM199eGB4WeLh8/edit#slide=id.p)
+
+[Deliverable 2](https://docs.google.com/presentation/d/1ltr0ZLsUw2yxjHLITAoI31hXX9mW4PJ6qKB8BpsPaQk/edit#slide=id.p)
+
+[Deliverable 4](https://docs.google.com/presentation/d/1W5f1KXNbWr0Nkb8qHLop1N2Gx9JlB-RgrjllJBYb47A/edit)
+
+## Deliverable (semester 2)
 [Deliverable 1](https://docs.google.com/presentation/d/1-wQsqLGdLJsQUtgwFCpTCM87cYUTspPBZYAgKDZ7tU8/edit#slide=id.p1)
 
 [Deliverable 2](https://docs.google.com/presentation/d/1SSWTbT7STOrT0CvDprPV-llJMFJKsghZFBAnfoCtIvA/edit#slide=id.p13)
