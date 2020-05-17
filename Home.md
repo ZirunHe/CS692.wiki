@@ -36,7 +36,7 @@ This application benefits all business mans, enabling them to generate and edit 
 [Deliverable 4](https://docs.google.com/presentation/d/15yjLXn2d0RVoy5OtfIKqah2g1OoPHusr10RePAFFn2E/edit#slide=id.p5)
 
 ## Presentation
-[Final Report](https://learn-us-east-1-prod-fleet01-xythos.s3.us-east-1.amazonaws.com/5c0e944292c0d/6379330?response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%27Team%25203%2520CS-692-Spr_gallery_2560x1440.mp4&response-content-type=video%2Fmp4&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20200514T203021Z&X-Amz-SignedHeaders=host&X-Amz-Expires=21600&X-Amz-Credential=AKIAZH6WM4PLTYPZRQMY%2F20200514%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=5f81ca504a53f5e8e7790e5770bc6b671f771c8ddeed11cc64b2d26b9b9e6452)
+[Final presentation](http://webpage.pace.edu/zh47675w/Test/Team%203%20CS-692-Spr_gallery_2560x1440.mp4)
 
 ## Technical Paper
 [Technical Paper](https://docs.google.com/document/d/1MGsqFnsYZ0fZP9Of3qk9HFmm5XwT7VM_QAyoU-sERVk/edit)
